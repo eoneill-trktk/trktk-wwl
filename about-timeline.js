@@ -3,7 +3,7 @@
     slickCSS.rel = 'stylesheet';
     slickCSS.href = 'https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css';
     document.head.appendChild(slickCSS);
-
+ 
     const styleTag = document.createElement('style');
     styleTag.textContent = `
       .tl-carousel-container {
